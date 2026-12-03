@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Beyond Labels promotes gender equality in education.">
+<title>Beyond Labels | Gender Equality in Education</title>
+<style>
+
+:root{--purple:#54258c;--deep:#32105e;--mid:#7136a5;--lav:#f0e8fa;--pale:#fbf8ff;--ink:#291747;--muted:#655775;--line:#e4d8f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:#f5effb;color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.58}
+a{color:inherit}.site-frame{width:min(1120px,calc(100% - 28px));margin:28px auto;padding:28px;background:#4b237f;box-shadow:0 12px 36px #21102d30;animation:frameIn .7s ease both}
+.site{overflow:hidden;border:5px solid #e6d8f6;border-radius:22px;background:#f8f4ff}
+.hero{min-height:165px;padding:20px 28px;display:grid;grid-template-columns:150px 1fr 110px;align-items:center;gap:14px;color:white;text-align:center;background:radial-gradient(circle at 25% 35%,#a66ad055,transparent 22%),linear-gradient(110deg,#431779,#612a98 58%,#4c1d82);position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:220px;height:220px;border:1px solid #ffffff24;border-radius:50%;right:-70px;top:-120px;animation:orbit 14s linear infinite}
+.cap-art{width:130px;height:112px;justify-self:center;animation:float 4s ease-in-out infinite}.gender-art{width:96px;height:100px;justify-self:center;animation:float 4.5s ease-in-out infinite reverse}
+.eyebrow{margin:0 0 3px;font-size:13px;font-weight:800;letter-spacing:.8px}
+h1{margin:0;font-size:clamp(30px,5vw,48px);line-height:1;letter-spacing:.5px;font-weight:900}
+.tagline{margin:7px 0 3px;font-size:clamp(14px,2vw,19px);font-weight:800}.subline{margin:0;font-size:13px;font-weight:600}
+.nav{display:flex;justify-content:center;align-items:center;gap:4px;min-height:55px;padding:5px 10px 8px;background:#f1eafa;border-bottom:1px solid #e1d3ef;flex-wrap:wrap}
+.nav a{min-width:100px;padding:10px 12px;color:#281344;text-decoration:none;text-align:center;font-size:11px;font-weight:900;border-radius:25px;transition:background .2s,transform .2s,color .2s}
+.nav a:hover,.nav a.active{color:white;background:#59218f;transform:translateY(-2px);box-shadow:0 5px 12px #59218f30}
+main{background:linear-gradient(135deg,#fbf9ff,#f2eafb)}
+.page-content{padding:28px 25px 38px;min-height:380px}
+.page-heading{text-align:center;max-width:780px;margin:0 auto 26px;animation:rise .7s ease both}
+.kicker{font-size:11px;letter-spacing:1.7px;color:#8144ac;font-weight:900;text-transform:uppercase}
+.page-heading h2{margin:5px 0 8px;color:var(--deep);font-size:clamp(25px,3.5vw,34px);line-height:1.2}
+.page-heading p{margin:0;color:var(--muted)}
+.welcome-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:13px}
+.left-stack{display:grid;gap:11px}
+.panel{border:1px solid var(--line);border-radius:19px;background:#ffffffd9;box-shadow:0 3px 8px #391a5710}
+.welcome{padding:19px}.welcome h2{margin:0 0 6px;font-size:clamp(20px,2.4vw,27px);line-height:1.12;color:#28134e}
+.welcome p{margin:0;font-size:15px;font-weight:600}
+.advocacy{padding:16px;text-align:center;color:white;border-radius:19px;background:linear-gradient(110deg,#4a1b80,#58248e)}
+.advocacy strong{display:block;font-size:13px;letter-spacing:.7px}.advocacy h3{margin:4px auto 7px;font-size:22px;line-height:1.16}.advocacy p{margin:0;font-size:12px}
+.why{position:relative;overflow:hidden;min-height:255px;padding:19px 18px 118px;background:linear-gradient(135deg,#f9f5ff,#e9dcf8)}
+.why h2{margin:0 0 8px;font-size:21px;color:#241144}.why p{margin:0;max-width:300px;font-size:14px;font-weight:600}
+.students{position:absolute;width:240px;height:135px;right:0;bottom:-2px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{padding:19px;border:1px solid var(--line);border-radius:16px;background:white;box-shadow:0 4px 14px #35105f0b;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 12px 24px #35105f18}
+.symbol{font-size:27px}.card h3{margin:5px 0;color:#42166e;font-size:17px}.card p{margin:0;color:#554965;font-size:14px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px}.soft{padding:20px;border-radius:17px;background:white;border:1px solid var(--line)}.soft h3{margin:0 0 8px;color:#42166e}
+ul.clean{margin:8px 0 0;padding-left:21px}ul.clean li{margin:8px 0}
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.step{padding:17px;background:white;border:1px solid var(--line);border-radius:15px}.step:before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#59218f;color:white;font-weight:900;margin-bottom:8px}
+.quiz-wrap{max-width:790px;margin:auto;padding:22px;background:white;border:1px solid var(--line);border-radius:18px;box-shadow:0 6px 20px #32105e12}
+.quiz-top{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;color:#674d7c;font-size:13px;font-weight:800}
+.progress{height:8px;background:#eee5f6;border-radius:9px;overflow:hidden;margin:10px 0 18px}.progress span{display:block;height:100%;width:0;background:#6b2d9c;transition:width .35s}
+.question{font-size:19px;font-weight:900;color:#32105e;margin:10px 0 13px}
+.answer{display:block;width:100%;text-align:left;padding:12px 14px;margin:9px 0;border:1px solid #dfd0ed;border-radius:12px;background:#fff;color:#2d1a43;font:inherit;cursor:pointer;transition:background .2s,border .2s,transform .2s}
+.answer:hover{background:#f6effc;transform:translateX(3px)}.answer.selected{border:2px solid #6b2d9c;background:#f1e6fb}.answer:disabled{cursor:default}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.btn{border:0;border-radius:25px;padding:11px 20px;background:#59218f;color:white;font-weight:800;cursor:pointer;transition:transform .2s,background .2s}.btn:hover{background:#381265;transform:translateY(-2px)}.btn.secondary{background:#eee5f6;color:#3b1a5e}
+#quizFeedback{min-height:28px;margin-top:12px;font-weight:700;color:#4a2869}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:16px}.contact-card{padding:20px;border:1px solid var(--line);border-radius:17px;background:white}.contact-card h3{margin:0 0 8px;color:#42166e}
+.contact-item{padding:10px 0;border-bottom:1px solid #eee6f5}.contact-item:last-child{border:0}.contact-item strong{display:block;color:#42166e}.contact-item span{font-size:14px;color:var(--muted)}
+.field{display:block;margin:10px 0 5px;font-weight:800;font-size:13px;color:#43245e}input,textarea{width:100%;padding:11px 12px;border:1px solid #d9c9e8;border-radius:10px;font:inherit;background:#fff;color:var(--ink)}textarea{min-height:105px;resize:vertical}.note{font-size:12px;color:#746581;margin:9px 0 0}#contactStatus{font-size:13px;font-weight:700;margin-top:10px}
+footer{padding:22px;text-align:center;background:#321052;color:#f4eaff;font-size:13px}footer p{margin:3px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+@keyframes frameIn{from{opacity:0;transform:translateY(16px) scale(.99)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@media(max-width:720px){.site-frame{width:calc(100% - 14px);margin:10px auto;padding:9px}.site{border-width:3px;border-radius:15px}.hero{grid-template-columns:58px 1fr 48px;gap:5px;min-height:118px;padding:12px 5px}.cap-art{width:56px;height:68px}.gender-art{width:46px;height:68px}.eyebrow{font-size:8px}h1{font-size:clamp(20px,6vw,33px)}.tagline{font-size:11px;margin-top:5px}.subline{font-size:8px}.nav{gap:0;padding:4px}.nav a{min-width:0;flex:1;padding:9px 2px;font-size:8px}.page-content{padding:23px 12px}.welcome-grid,.cards,.two-col,.steps,.contact-grid{grid-template-columns:1fr}.why{min-height:225px}.quiz-wrap{padding:15px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Single-file navigation: show one page section at a time. */
+.single-page { display:none; }
+.single-page.active-page { display:block; animation: rise .45s ease both; }
+.nav a.active { color:white; background:#59218f; transform:translateY(-2px); }
+</style>
+</head>
+<body>
+<div class="site-frame"><div class="site">
+<header class="hero" id="top">
+<svg class="cap-art" viewBox="0 0 180 130" role="img" aria-label="Graduation cap and books">
+<path d="M24 91l63-24 70 26-65 27z" fill="#fff"/><path d="M37 78l50-20 57 20-51 22z" fill="#d8c4ee"/><path d="M53 91l39-15 42 15-42 16z" fill="#fff"/><path d="M33 56L91 30l62 27-61 29z" fill="#21113e"/><path d="M33 56l59 30 61-29-61 15z" fill="#342052"/><path d="M90 29l62 28-61 12-58-13z" fill="#17102f"/><path d="M148 56v26" stroke="#f7d76c" stroke-width="4"/><circle cx="148" cy="85" r="5" fill="#f7d76c"/><path d="M18 26l4 8 8 3-8 4-4 8-4-8-8-4 8-3zM153 20l3 6 6 3-6 3-3 6-3-6-6-3 6-3z" fill="#f5d76e"/>
+</svg>
+<div><p class="eyebrow">GENDER EQUALITY IN EDUCATION</p><h1>BEYOND LABELS</h1><p class="tagline">Your Gender Doesn't Define Your Potential.</p><p class="subline">Promoting equality, respect, and equal opportunities for every student.</p></div>
+<svg class="gender-art" viewBox="0 0 120 120" role="img" aria-label="Gender equality symbol"><g fill="none" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="48" cy="63" r="19"/><path d="M61 49L96 14M79 14h17v17M48 82v25M36 96h24M34 56h28M34 66h28"/></g></svg>
+</header>
+<nav class="nav" aria-label="Main navigation">
+<a href="#home" data-page="home">HOME</a>
+<a href="#about" data-page="about">ABOUT</a>
+<a href="#issues" data-page="issues">ISSUES</a>
+<a href="#rights" data-page="rights">EQUAL RIGHTS</a>
+<a href="#quiz" data-page="quiz">QUIZ</a>
+<a href="#contact" data-page="contact">CONTACT</a>
+</nav>
+<main>
+<section class="single-page" id="home" data-section="home">
+<div class="page-content">
+<div class="welcome-grid">
+<div class="left-stack">
+<section class="panel welcome reveal"><h2>Welcome to Beyond Labels!</h2><p>Everyone deserves a fair chance to learn, grow, and succeed. Gender should never be a reason for limiting someone's dreams or opportunities.</p></section>
+<section class="advocacy reveal"><strong>OUR ADVOCACY</strong><h3>Beyond Gender: The Fight<br>for Equal Education</h3><p>We stand for a school environment where all students are respected, included, and treated fairly regardless of gender.</p></section>
+</div>
+<section class="panel why reveal"><h2>Why does equality matter?</h2><p>Because every student has talents, dreams, and abilities that deserve to be recognized and supported.</p>
+<svg class="students" viewBox="0 0 300 150" role="img" aria-label="Illustration of two students"><path d="M31 150q7-46 42-48 39 2 46 48" fill="#f6f7fb"/><path d="M47 106l-8 44h68l-10-45-24 14z" fill="#3b6eaa"/><path d="M54 105l19 19 18-19-8-12H63z" fill="#fff"/><path d="M50 51q0-31 28-31 31 0 32 32l-5 35q-9 19-29 18-23-2-29-25z" fill="#f0b98f"/><path d="M48 59q-8-36 20-43 34-9 47 19l-4 26-10-19-22-12-20 14-5 22z" fill="#202039"/><circle cx="67" cy="57" r="2.5"/><circle cx="91" cy="57" r="2.5"/><path d="M139 150q6-47 45-50 43 1 50 50" fill="#f5f5fa"/><path d="M155 105l-10 45h80l-12-47-27 17z" fill="#f4f0f8"/><path d="M170 106l18 18 18-18-8-11h-20z" fill="#fff"/><path d="M183 119l5 8 5-8-5-7z" fill="#7b2f89"/><path d="M145 45q4-29 38-29 34 0 40 34l-5 38q-10 22-34 22-26 0-37-25z" fill="#f1bd98"/><path d="M144 59q-9-37 18-49 32-15 53 9 12 13 7 42l-10-10-8-26q-24 18-52 10l-1 35z" fill="#282039"/><circle cx="164" cy="60" r="2.5"/><circle cx="190" cy="60" r="2.5"/><path d="M169 76q12 10 23-1" fill="none" stroke="#a95f5b" stroke-width="2"/><path d="M158 103l-4 47h13l9-37M204 103l8 47h-13l-8-37" fill="#fff"/><path d="M163 95l25 26 24-26" fill="none" stroke="#7b2f89" stroke-width="5"/></svg></section>
+</div>
+<div class="page-heading reveal" style="margin-top:30px"><div class="kicker">Our message</div><h2>Every Student Has Potential</h2><p>Education should open doors, not place limits on people. Explore the pages to learn about equality, recognize unfair stereotypes, and discover practical ways to make school more inclusive.</p></div>
+<div class="cards"><article class="card reveal"><div class="symbol">📚</div><h3>Learn</h3><p>Understand what gender equality means in everyday school life.</p></article><article class="card reveal"><div class="symbol">🤝</div><h3>Respect</h3><p>Value the experiences, choices, and abilities of every classmate.</p></article><article class="card reveal"><div class="symbol">🌱</div><h3>Take action</h3><p>Help create a school community where everyone can participate.</p></article></div>
+</div>
+</section><section class="single-page" id="about" data-section="about">
+<div class="page-content"><div class="page-heading"><div class="kicker">About the campaign</div><h2>What Is Beyond Labels?</h2><p>Beyond Labels is an educational advocacy project that encourages fairness, respect, and equal opportunities for every student, regardless of gender.</p></div>
+<div class="two-col"><article class="soft reveal"><div class="symbol">🎯</div><h3>Our Mission</h3><p>To promote a safe and inclusive learning environment where students can develop their skills, express their interests, and pursue their goals without being limited by gender stereotypes.</p></article><article class="soft reveal"><div class="symbol">🌟</div><h3>Our Vision</h3><p>A school community where every learner feels valued, has a fair chance to participate, and is encouraged to reach their full potential.</p></article></div>
+<div class="page-heading reveal" style="margin-top:32px"><div class="kicker">Our core values</div><h2>What We Stand For</h2></div>
+<div class="cards"><article class="card reveal"><div class="symbol">⚖️</div><h3>Fairness</h3><p>Give everyone equal consideration and opportunity.</p></article><article class="card reveal"><div class="symbol">💜</div><h3>Respect</h3><p>Treat people with dignity and listen to their perspectives.</p></article><article class="card reveal"><div class="symbol">🌈</div><h3>Inclusion</h3><p>Make sure everyone can take part and feel welcome.</p></article></div>
+</div>
+</section><section class="single-page" id="issues" data-section="issues">
+<div class="page-content"><div class="page-heading"><div class="kicker">Recognize the barriers</div><h2>Issues Affecting Gender Equality</h2><p>Unfair assumptions and unequal treatment can affect students' confidence, participation, and opportunities at school.</p></div>
+<div class="cards"><article class="card reveal"><div class="symbol">🏷️</div><h3>Gender Stereotypes</h3><p>Assuming that certain subjects, sports, hobbies, or careers are only suitable for one gender can discourage students from exploring their interests.</p></article><article class="card reveal"><div class="symbol">⚖️</div><h3>Unequal Opportunities</h3><p>Students may be overlooked for leadership roles, school activities, resources, or encouragement because of assumptions about gender.</p></article><article class="card reveal"><div class="symbol">💬</div><h3>Bullying and Disrespect</h3><p>Hurtful jokes, exclusion, and unfair comments can make students feel unwelcome and affect their learning experience.</p></article></div>
+<div class="page-heading reveal" style="margin-top:34px"><div class="kicker">From awareness to action</div><h2>How Can We Address These Issues?</h2></div>
+<div class="steps"><article class="step reveal"><h3>Recognize assumptions</h3><p>Question ideas that limit what someone can do based on gender.</p></article><article class="step reveal"><h3>Speak respectfully</h3><p>Avoid hurtful language and support classmates who are treated unfairly.</p></article><article class="step reveal"><h3>Include everyone</h3><p>Share opportunities and encourage all students to participate.</p></article></div>
+</div>
+</section><section class="single-page" id="rights" data-section="rights">
+<div class="page-content"><div class="page-heading"><div class="kicker">Every student matters</div><h2>Equal Rights in Education</h2><p>All students deserve a fair and supportive learning environment where they can participate, learn, and succeed.</p></div>
+<div class="two-col"><article class="soft reveal"><h3>Students deserve the right to:</h3><ul class="clean"><li>Access education and learning resources fairly.</li><li>Be treated with dignity and respect.</li><li>Participate in classroom activities and leadership.</li><li>Explore subjects, interests, and future careers freely.</li><li>Learn in an environment free from bullying and discrimination.</li></ul></article><article class="soft reveal"><h3>What equality looks like at school</h3><ul class="clean"><li>Teachers give students fair chances to answer and lead.</li><li>School clubs and activities welcome everyone.</li><li>Learning materials avoid unfair stereotypes.</li><li>Concerns about bullying are taken seriously.</li><li>Students listen to and support one another.</li></ul></article></div>
+<div class="page-heading reveal" style="margin-top:32px"><div class="kicker">Build a better classroom</div><h2>Simple Actions Make a Difference</h2></div>
+<div class="cards"><article class="card reveal"><div class="symbol">👂</div><h3>Listen</h3><p>Take classmates' experiences seriously and show empathy.</p></article><article class="card reveal"><div class="symbol">🙌</div><h3>Encourage</h3><p>Support everyone's chance to try, learn, and lead.</p></article><article class="card reveal"><div class="symbol">🛡️</div><h3>Speak up safely</h3><p>If someone is being treated unfairly, seek support from a trusted teacher or adult.</p></article></div>
+</div>
+</section><section class="single-page" id="quiz" data-section="quiz">
+<div class="page-content"><div class="page-heading"><div class="kicker">Check your knowledge</div><h2>Beyond Labels Quiz</h2><p>Answer these 8 multiple-choice questions to review what you have learned. Your score appears when you finish.</p></div>
+<div class="quiz-wrap reveal"><div class="quiz-top"><span id="quizCount">Question 1 of 8</span><span id="quizScore">Score: 0</span></div><div class="progress"><span id="progressBar"></span></div><div class="question" id="questionText"></div><div id="answerList"></div><div class="actions"><button class="btn" id="checkBtn" type="button">Check answer</button><button class="btn secondary" id="restartBtn" type="button">Restart quiz</button></div><div id="quizFeedback" aria-live="polite"></div></div></div>
+<script src="assets/quiz.js"></script>
+</section><section class="single-page" id="contact" data-section="contact">
+<div class="page-content"><div class="page-heading"><div class="kicker">Let's connect</div><h2>Contact Beyond Labels</h2><p>Have a question, suggestion, or idea for promoting equality in education? We'd be glad to hear from you.</p></div>
+<div class="contact-grid"><div class="contact-card reveal"><h3>Get in touch</h3><p>Use the contact details approved by your school or project group.</p><div class="contact-item"><strong>Project</strong><span>Beyond Labels — Gender Equality in Education</span></div><div class="contact-item"><strong>Email</strong><span>paulmaksimpingol1234@gmail.com</span></div><div class="contact-item"><strong>School / Location</strong><span>Don Bosco High School Parañaque</span></div><div class="contact-item"><strong>Social media</strong><span>https://www.facebook.com/paulmaksim</span></div><p class="note">Here's our socials. Feel free to contact us.</p></div>
+<div class="contact-card reveal"><h3>Send a message</h3><form id="contactForm"><label class="field" for="visitorName">Your name</label><input id="visitorName" name="name" required placeholder="Enter your name"><label class="field" for="visitorEmail">Your email</label><input id="visitorEmail" name="email" type="email" required placeholder="you@example.com"><label class="field" for="visitorMessage">Message</label><textarea id="visitorMessage" name="message" required placeholder="Write your message here..."></textarea><button class="btn" type="submit">Submit message</button><p class="note">Feedbacks will be appreciated.</p><div id="contactStatus" aria-live="polite"></div></form></div></div></div>
+<script src="assets/contact.js"></script>
+</section>
+</main>
+<footer><p><strong>BEYOND LABELS</strong> — Gender Equality in Education</p><p>Respect • Inclusion • Equal Opportunity</p><p>Every student deserves the chance to learn, grow, and succeed.</p></footer>
+</div></div>
+<script>
+
+document.addEventListener('DOMContentLoaded',()=>{
+  const current=location.pathname.split('/').pop()||'index.html';
+  document.querySelectorAll('.nav a').forEach(a=>{
+    if(a.getAttribute('href')===current)a.classList.add('active');
+  });
+  const items=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    const observer=new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}});
+    },{threshold:.12});
+    items.forEach(item=>observer.observe(item));
+  }else{items.forEach(item=>item.classList.add('visible'))}
+  const form=document.getElementById('contactForm');
+  if(form)form.addEventListener('submit',e=>{
+    e.preventDefault();
+    const name=document.getElementById('visitorName').value.trim();
+    const status=document.getElementById('contactStatus');
+    status.textContent=`Thank you, ${name}. This demo form does not send messages yet. Connect a form service to receive submissions.`;
+    form.reset();
+  });
+});
+
+</script>
+<script>
+/* One-file page switching and hash navigation. */
+document.addEventListener('DOMContentLoaded', () => {
+  const pages = [...document.querySelectorAll('.single-page')];
+  const links = [...document.querySelectorAll('.nav a')];
+  function showPage(id, updateHash=true) {
+    if (!pages.some(p => p.id === id)) id = 'home';
+    pages.forEach(p => p.classList.toggle('active-page', p.id === id));
+    links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+    if (updateHash && location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
+    window.scrollTo({top: 0, behavior: 'smooth'});
+    // Reveal elements in the newly shown page.
+    document.querySelectorAll('#' + id + ' .reveal').forEach(el => el.classList.add('visible'));
+  }
+  links.forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    showPage(a.getAttribute('href').slice(1));
+  }));
+  showPage(location.hash.slice(1) || 'home', false);
+});
+</script>
+<script>
+
+const quizQuestions=[
+{q:"What does gender equality in education mean?",a:["Only some students get learning opportunities","All students have fair chances to learn and participate","Students must choose subjects based on gender","Everyone must have the same interests"],c:1,e:"Equality means fair access and opportunity for every student."},
+{q:"Which is an example of a gender stereotype?",a:["Anyone can enjoy science","All students can join a reading club","Assuming boys are always better at technology","Encouraging students to explore interests"],c:2,e:"A stereotype makes an assumption about someone based on gender."},
+{q:"A class is choosing a group leader. What is the fairest approach?",a:["Choose based on ability and willingness, not gender","Only let boys volunteer","Only let girls volunteer","Choose based on a stereotype"],c:0,e:"Leadership opportunities should be open fairly to all students."},
+{q:"What should you do if a classmate is excluded because of gender?",a:["Ignore it every time","Join in the teasing","Spread the story","Support the classmate and seek help from a trusted adult"],c:3,e:"Respectful support and help from a trusted adult can make school safer."},
+{q:"Which action helps create an inclusive classroom?",a:["Making jokes about classmates","Listening respectfully to different experiences","Stopping some students from joining activities","Assuming what people can do"],c:1,e:"Listening and respect help everyone feel included."},
+{q:"Why should schools challenge gender stereotypes?",a:["They can limit choices and confidence","They help students discover their talents","They guarantee fairness","They make all interests identical"],c:0,e:"Stereotypes can discourage students from exploring their abilities."},
+{q:"Which statement best supports equal opportunity?",a:["Some careers are only for one gender","Activities should be assigned by gender","Students should be encouraged by their interests and abilities","Only certain students should lead"],c:2,e:"Interests, effort, and abilities—not gender assumptions—should guide encouragement."},
+{q:"What is one way you can promote equality every day?",a:["Use hurtful labels","Leave people out","Make assumptions about classmates","Treat others fairly and invite everyone to participate"],c:3,e:"Everyday respect and inclusion help build a fair community."}
+];
+let qIndex=0,score=0,chosen=null,checked=false,finished=false;
+const qText=document.getElementById('questionText'),answers=document.getElementById('answerList'),feedback=document.getElementById('quizFeedback'),checkBtn=document.getElementById('checkBtn');
+function renderQuestion(){
+ const item=quizQuestions[qIndex];chosen=null;checked=false;finished=false;
+ document.getElementById('quizCount').textContent=`Question ${qIndex+1} of ${quizQuestions.length}`;
+ document.getElementById('quizScore').textContent=`Score: ${score}`;
+ document.getElementById('progressBar').style.width=`${qIndex/quizQuestions.length*100}%`;
+ qText.textContent=item.q;answers.innerHTML='';feedback.textContent='';checkBtn.textContent='Check answer';
+ item.a.forEach((answer,i)=>{const b=document.createElement('button');b.type='button';b.className='answer';b.textContent=`${String.fromCharCode(65+i)}. ${answer}`;b.addEventListener('click',()=>{if(checked)return;chosen=i;document.querySelectorAll('.answer').forEach(x=>x.classList.remove('selected'));b.classList.add('selected')});answers.appendChild(b)});
+}
+function showResults(){
+ finished=true;document.getElementById('quizCount').textContent='Quiz completed';document.getElementById('progressBar').style.width='100%';
+ qText.textContent=`You scored ${score} out of ${quizQuestions.length}!`;answers.innerHTML='';
+ feedback.textContent=score===8?'Excellent work! You have a strong understanding of equality and inclusion.':score>=5?'Good job! Review the explanations and keep learning.':'Thanks for participating! Review the website and try again.';
+ checkBtn.textContent='Try again';
+}
+checkBtn.addEventListener('click',()=>{
+ if(finished){qIndex=0;score=0;renderQuestion();return}
+ if(!checked){if(chosen===null){feedback.textContent='Please select an answer first.';return}
+ checked=true;const item=quizQuestions[qIndex],correct=chosen===item.c;if(correct)score++;
+ document.querySelectorAll('.answer').forEach((b,i)=>{b.disabled=true;if(i===item.c)b.classList.add('selected')});
+ feedback.textContent=(correct?'Correct! ':'Not quite. ')+item.e;document.getElementById('quizScore').textContent=`Score: ${score}`;
+ checkBtn.textContent=qIndex===quizQuestions.length-1?'See results':'Next question';
+ }else if(qIndex<quizQuestions.length-1){qIndex++;renderQuestion()}else{showResults()}
+});
+document.getElementById('restartBtn').addEventListener('click',()=>{qIndex=0;score=0;renderQuestion()});
+renderQuestion();
+
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const form = document.getElementById('contactForm');
+  if (form) form.addEventListener('submit', event => {
+    event.preventDefault();
+    const name = document.getElementById('visitorName').value.trim();
+    const status = document.getElementById('contactStatus');
+    status.textContent = `Thank you, ${name}. This demo form does not send messages yet. Connect a form service to receive submissions.`;
+    form.reset();
+  });
+});
+</script>
+
+</body>
+</html>
